@@ -1,0 +1,62 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Contact Us - Classic Barbershop{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Contact Us</h1>
+        <p>Get in touch with Classic Barbershop</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Visit Our Shop</h2>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p>123 Main Street<br>
+                    City, State 12345<br>
+                    United States</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>(555) 123-4567</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>info@classicbarbershop.com</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 7:00 PM<br>
+                    Saturday: 8:00 AM - 6:00 PM<br>
+                    Sunday: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-map">
+            <h2>Find Us</h2>
+            <div class="map-placeholder">
+                <p>Map integration can be added here</p>
+                <p>Visit us at: 123 Main Street, City, State 12345</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="contact-additional">
+        <h2>Get in Touch</h2>
+        <p>Have questions about our services or products? Feel free to reach out to us using any of the methods above, or visit us during business hours.</p>
+        
+        <div class="quick-actions">
+            <a href="{% url 'book' %}" class="btn btn-primary">Book Appointment</a>
+            <a href="{% url 'services' %}" class="btn btn-secondary">View Services</a>
+            <a href="{% url 'shop' %}" class="btn btn-secondary">Browse Shop</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

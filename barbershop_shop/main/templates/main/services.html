@@ -1,0 +1,36 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Services - Classic Barbershop{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Our Services</h1>
+        <p>Choose from our range of professional grooming services</p>
+    </div>
+
+    <div class="services-grid">
+        {% for service in services %}
+            <div class="service-card">
+                <h3>{{ service.name }}</h3>
+                <p class="service-description">{{ service.description }}</p>
+                <div class="service-details">
+                    <span class="price">${{ service.price }}</span>
+                    {% if service.duration %}
+                        <span class="duration">{{ service.duration }}</span>
+                    {% endif %}
+                </div>
+                <a href="{% url 'book' %}" class="btn btn-primary">Book Now</a>
+            </div>
+        {% empty %}
+            <p>No services available at the moment. Please check back later.</p>
+        {% endfor %}
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to book your appointment?</h2>
+        <p>Click below to schedule your visit</p>
+        <a href="{% url 'book' %}" class="btn btn-primary btn-large">Book Appointment</a>
+    </div>
+</div>
+{% endblock %}

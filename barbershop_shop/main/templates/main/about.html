@@ -1,0 +1,54 @@
+{% extends 'main/base.html' %}
+
+{% block title %}About Us - Classic Barbershop{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>About Classic Barbershop</h1>
+    </div>
+
+    <div class="about-content">
+        <div class="about-text">
+            <h2>Our Story</h2>
+            <p>Welcome to Classic Barbershop, where tradition meets modern grooming excellence. Since 2020, we've been providing exceptional barber services and premium grooming products to gentlemen who appreciate quality craftsmanship.</p>
+            
+            <p>Our team of experienced barbers is dedicated to helping you look and feel your best. Whether you need a classic haircut, a modern style, or professional grooming advice, we're here to serve you.</p>
+            
+            <h2>Our Mission</h2>
+            <p>To provide an exceptional grooming experience that combines traditional barbering techniques with modern style and premium products, ensuring every client leaves feeling confident and refreshed.</p>
+        </div>
+        
+        <div class="about-features">
+            <h2>Why Choose Us?</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <h3>Experienced Barbers</h3>
+                    <p>Our team has over 20 years of combined experience in men's grooming</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h3>Premium Products</h3>
+                    <p>We use and sell only the highest quality grooming products</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h3>Relaxing Atmosphere</h3>
+                    <p>Enjoy a comfortable, welcoming environment during your visit</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h3>Convenient Booking</h3>
+                    <p>Easy online booking system and flexible scheduling</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="cta-section">
+        <h2>Ready to Experience Classic Barbershop?</h2>
+        <p>Book your appointment today and discover the difference</p>
+        <a href="{% url 'book' %}" class="btn btn-primary btn-large">Book Now</a>
+    </div>
+</div>
+{% endblock %}

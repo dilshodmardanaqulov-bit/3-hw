@@ -1,0 +1,54 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Home - Classic Barbershop{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Classic Barbershop</h1>
+        <p>Experience the art of traditional grooming with modern style</p>
+        <div class="hero-buttons">
+            <a href="{% url 'book' %}" class="btn btn-primary">Book Appointment</a>
+            <a href="{% url 'services' %}" class="btn btn-secondary">View Services</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <section class="features">
+        <h2>Why Choose Us?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Expert Barbers</h3>
+                <p>Our experienced barbers are masters of their craft</p>
+            </div>
+            <div class="feature-card">
+                <h3>Premium Products</h3>
+                <p>Shop our curated selection of grooming essentials</p>
+            </div>
+            <div class="feature-card">
+                <h3>Easy Booking</h3>
+                <p>Book your appointment online in just a few clicks</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="quick-links">
+        <h2>Quick Links</h2>
+        <div class="link-grid">
+            <a href="{% url 'services' %}" class="link-card">
+                <h3>Services</h3>
+                <p>View our range of grooming services</p>
+            </a>
+            <a href="{% url 'shop' %}" class="link-card">
+                <h3>Shop</h3>
+                <p>Browse our premium grooming products</p>
+            </a>
+            <a href="{% url 'book' %}" class="link-card">
+                <h3>Book Now</h3>
+                <p>Schedule your appointment today</p>
+            </a>
+        </div>
+    </section>
+</div>
+{% endblock %}
